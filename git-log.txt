@@ -1,0 +1,8 @@
+* b379e33 docs: add verified source list
+*   626efb5 merge: integrate analysis branch
+|\  
+| * 2c9b6e0 docs: add evidence analysis and migration plan
+|/  
+* c7bba08 test: define antivirus test cases
+* 86d0968 docs: add installation and setup guide
+* ae4cb7f docs: initialize practice repository
